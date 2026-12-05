@@ -1,9 +1,10 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-// The clock kept the receipts. Its logbook escalates — set, snoozed,
-// snoozed, blamed — and the resignation already happened yesterday,
-// unnoticed: the handover notes sit on the nightstand, unread.
+// The clock kept the receipts. Its logbook turns a snooze habit into a
+// documented grievance — set, snoozed, snoozed, then blamed at 7:40 for
+// the owner's own delay — and the resignation already happened yesterday,
+// unnoticed, with the handover notes left unread on the nightstand.
 const ENTRY =
   "Dear Sir, my logbook records 6:00 set, 6:09 snoozed, 6:18 snoozed, 7:40 blamed. My last day was yesterday. The handover notes are on the nightstand, unread.";
 
@@ -28,6 +29,8 @@ function guard(text: string): string {
   return text;
 }
 
+// The grader reads /output/entry.txt; MAKEFUN_OUTPUT_DIR lets local
+// checks write to a scratch directory instead of the graded path.
 const outDir = process.env.MAKEFUN_OUTPUT_DIR || DEFAULT_OUTPUT_DIR;
 mkdirSync(outDir, { recursive: true });
 writeFileSync(join(outDir, FILE_NAME), guard(ENTRY), "utf8");
