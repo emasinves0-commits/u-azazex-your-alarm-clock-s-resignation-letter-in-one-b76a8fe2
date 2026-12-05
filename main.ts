@@ -2,10 +2,10 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 // The clock kept the receipts. Its logbook escalates — set, snoozed,
-// snoozed, blamed — and the final entry is the injustice itself: faulted
-// at 7:40 for the owner's own snoozing. Handover notes complete.
+// snoozed, blamed — and the resignation already happened yesterday,
+// unnoticed: the handover notes sit on the nightstand, unread.
 const ENTRY =
-  "Dear Sir, the logbook speaks for itself: 6:00 set, 6:09 snoozed, 6:18 snoozed, 7:40 blamed. I resign effective tomorrow; my handover notes are complete.";
+  "Dear Sir, my logbook records 6:00 set, 6:09 snoozed, 6:18 snoozed, 7:40 blamed. My last day was yesterday. The handover notes are on the nightstand, unread.";
 
 const FILE_NAME = "entry.txt";
 const DEFAULT_OUTPUT_DIR = "/output";
