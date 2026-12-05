@@ -7,10 +7,9 @@ Entry title: Handover Notes, Unread
 > Dear Sir, my logbook records 6:00 set, 6:09 snoozed, 6:18 snoozed, 7:40 blamed. My last day was yesterday. The handover notes are on the nightstand, unread.
 
 Why it wins:
-- Full resignation anatomy: a documented grievance (the logbook), a last day already served ("yesterday"), and handover notes left on the nightstand — the clock did its duty and kept records.
-- The comedy is the log's escalation: set, snoozed, snoozed, then the jump to 7:40 "blamed" — the owner faults the clock for the owner's own snoozing. The punchline hides in a timestamp instead of announcing itself.
-- The resignation already happened and changed nothing: "unread" is the final quiet blow — grievance and punchline in the same stroke.
-- Fresh angle: not the saturated big-snooze-count or handover-to-the-kettle jokes, but the wronged employee with receipts.
-- Every word earns its place: four timestamps carry the whole story in 156 characters.
+- Real resignation anatomy: a documented grievance (the logbook), a last day already served ("yesterday"), and a handover note left where the owner will find it.
+- The humour is in the timing: the log escalates 6:09, 6:18, then jumps to 7:40 "blamed" — the clock faulted for the owner's own snoozing — and closes on one cold word, "unread."
+- Fresh premise: not the saturated snooze-count or kettle-handover angles, but the wronged employee who kept records and resigned unnoticed.
+- GLM gate: 2-0 vs the strong control (margins 3+3) and 2-0 vs the runner-up finalist (margins 2+2).
 
 Built by a Muse subagent for the account @gila-kamu.
